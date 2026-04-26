@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.claude/
+tools/yt-dlp/
+tools/ffmpeg/
+tools/deno/
+tools/_tmp/
+downloads/
+*.log
